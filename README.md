@@ -1,38 +1,22 @@
-<div align="center">
+<p><img src="assets/field-title.svg" width="100%" alt="林在水的水林观测站。机器人说：同一道题，再答一次。" /></p>
+<p><img src="assets/field-status.svg" width="100%" alt="上海交通大学建筑学硕士在读；常用 React 和 Python。" /></p>
 
-<img src="assets/game-title.png" width="100%" alt="林在水｜建筑学、AI 产品与人机交互" />
+<h2>项目手记</h2>
+<p><img src="assets/field-speaking.svg" width="100%" alt="01 · 主项目：Say It Again V4，口语练习产品" /></p>
+<p>我备考雅思时，读完一段口语点评，最难的是知道下一遍该改哪里。于是我做了 <strong>Say It Again</strong>：从刚才的回答里挑出一句，只指出一个最值得改的地方，然后让练习者重答同一道题。</p>
+<p>早期试用：5 位测试者，16 条反馈。另做了 8 个文本评测用例，共发出 14 次请求。</p>
+<p><a href="https://github.com/waterhomie/examiner-victoria">查看 Say It Again 源码 →</a></p>
 
-<img src="assets/game-status.png" width="100%" alt="角色状态：上海交通大学建筑学硕士在读" />
+<p><img src="assets/field-sleep.svg" width="100%" alt="02 · 睡眠热环境研究：床边的一段夜间信号" /></p>
+<p><strong>人睡着后，房间该在什么时候调节温度？</strong> 我先用 Sleep-EDF 的一晚公开数据跑了睡眠分期，检查算法判断与人工标注是否一致。这一步在验证睡眠信号怎么读，还没有接入设备控制室温。</p>
 
-<img src="assets/game-saves.png" width="100%" alt="早期口语产品：5 位匿名测试者、16 条反馈；另有 8 个文本评测用例" />
+<p><img src="assets/field-atoll.svg" width="100%" alt="03 · 环礁聚落设计：围绕潟湖排列的建筑平面" /></p>
+<p><strong>沿着同一圈岸线，建筑还能怎么排？</strong> 我把岸线、密度和视线写成生成规则，让不同的度假聚落方案在同一组约束下比较。</p>
 
-<img src="assets/game-quests.png" width="100%" alt="在做的事：Say It Again、睡眠热环境研究、环礁海岛生成设计" />
-
-<img src="assets/game-chapters.png" width="100%" alt="经历：建筑学本科、口语产品原型、建筑学硕士在读、科研工具评测" />
-
-<a href="https://github.com/waterhomie/examiner-victoria"><img width="49%" src="assets/game-source.png" alt="打开 Say It Again 项目源码" /></a>
-<a href="https://waterhomie.github.io/"><img width="49%" src="assets/game-site.png" alt="打开林在水的个人网站" /></a>
-
-<img width="100%" src="assets/game-loop.png" alt="V4 练习流程：选题、作答、重点纠错、同题重答" />
-
-</div>
-
-<details><summary>PRESS START · 文字版与项目入口</summary>
-
-我在上海交通大学读建筑学硕士。最近在做两件事：让口语练习里的反馈能用到下一次作答，也想弄清楚人在睡着时，环境系统应该怎样做决定。
-
-[进入个人网站 →](https://waterhomie.github.io/)
-
-### ▸ Selected work
-
-| 项目 | 我在做什么 |
-| --- | --- |
-| [Say It Again](https://github.com/waterhomie/examiner-victoria) | 从自己的雅思备考需求开始。标出原句中的一个重点，然后重答同一道题。 |
-| 睡眠热环境 Agent | 用公开单夜数据对照睡眠分期，探索什么证据足以支持一次环境调节；尚不是实机控制系统。 |
-| 环礁海岛度假聚落 | 将岸线、密度和视线约束写成生成规则，比较不同布局。 |
-
-山东建筑大学建筑学本科，现于上海交通大学读建筑学硕士。
-
+<h2>关于我</h2>
+<p>山东建筑大学建筑学本科，现于上海交通大学读建筑学硕士。<a href="https://waterhomie.github.io/">进入个人网站 →</a></p>
+<details><summary>展开本科阶段的奖项与成绩</summary>
+<p><img src="assets/field-badges.svg" width="100%" alt="本科期间获 8 项竞赛奖，其中 2 项为国家级；专业前 5%，获优秀学生一等奖学金。" /></p>
 </details>
 
-<sub>Profile layout inspired by [Xinrui Zhou](https://github.com/xinrui-z/xinrui-z). Pixel scenes and project cards drawn for this profile.</sub>
+<p><sub>Profile layout inspired by <a href="https://github.com/xinrui-z/xinrui-z">Xinrui Zhou</a>. Pixel scenes drawn for this profile.</sub></p>
